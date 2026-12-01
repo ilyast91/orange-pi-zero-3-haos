@@ -1,0 +1,11 @@
+# Build inputs, images and release assets are not Git source.
+/artifacts/
+*.img
+*.img.xz
+*.img.part
+
+# Local experiment history, diagnostics and OS metadata.
+/docs/haos-generic-aarch64-orange-pi-zero3.md
+.DS_Store
+*.log
+__pycache__/
